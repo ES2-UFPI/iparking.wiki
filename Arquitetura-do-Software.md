@@ -38,3 +38,11 @@ As 3 camadas citadas anteriormente será hospedadas em 3 diferentes maquinas dif
 
 Na aplicação web, após o usuário interargir com a aplicação é feita uma requisição Http/Https para uma rota disponibilizada pela API que irá validar e processar os dados, com dados processados, irá enviar esses dados para que seja feita uma escrita de maneira adequeada no banco se utilizando também de requisições. Com isso o banco irá retornar dados que será processado e enviado de volta para o usuário usuário, já com o resultado.
 
+## Definição Tecnológica
+### React 
+O React é uma biblioteca JavaScript de código aberto com foco em criar interfaces de usuário em páginas e aplicações web.
+* [Documentação React](https://pt-br.reactjs.org/docs/getting-started.html)
+
+### Node.js 
+Node.js é um software de código aberto, multiplataforma, baseado no interpretador V8do Google e que permite a execução de códigos JavaScript fora de um navegador web.
+* [Documentação Node](https://nodejs.org/api/)
