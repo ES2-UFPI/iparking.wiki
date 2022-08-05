@@ -32,3 +32,5 @@ Será utilizado um banco de dados relacional MySQL.
 
 ### Hospedagem
 As 3 camadas citadas anteriormente será hospedadas em 3 diferentes maquinas diferentes em maquinas virtuais da Google Cloud
+
+# Diagrama de Implantação
