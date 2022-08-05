@@ -25,7 +25,7 @@ Padrão que será utilizada na interface será o MCV(Model/View/Controller) na q
 * Controller: É o intermediario entre entre a View e o Model que é reponsavel pelo controle de qual model deverá ser aplicado e qual view será mostrado ao usuário.
 
 ### API
-Será feita utilizando o framework NodeJs na qual irá regatar os dados envidados pelo cliente no bloco de inteface e validade e processar os dados para ter o retorno adequado. Será feito com arquitetura REST e utilizando a Object-Relational Mapping (ORM) Prima para fazer a conexão com o banco de dados e a manipulação dos dados mesmo.
+Será feita utilizando o framework NodeJs na qual irá regatar os dados envidados pelo cliente no bloco de inteface e validade e processar os dados para ter o retorno adequado. Será feito com arquitetura REST API e utilizando a Object-Relational Mapping (ORM) Prima para fazer a conexão com o banco de dados e a manipulação dos dados mesmo.
 
 ### Persistencia
 Será utilizado um banco de dados relacional MySQL.
