@@ -17,3 +17,9 @@ Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco d
 ## Detalhamento dos Módulos
 ### Aplicação WEB
 Camada de interação com o cliente. Essa parte será responsável para o cliente interagir de maneira amigável com o sistema, utilizaremos React para a aplicação Web com arquitetura MVC e a bibliotea Axios para requisições Http com a API.
+
+### Padrão MVC(UI)
+Padrão que será utilizada na interface será o MCV(Model/View/Controller) na qual irá dividir a aplicação em 3 parte:
+* View: Parte gráfica na qual irá exibir dados fornecidos pelo sistema e pegar dados fornecidos pelo usuário.
+* Model: É a camada que contem a estrutura de dado da aplicação.
+* Controller: É o intermediario entre entre a View e o Model que é reponsavel pelo controle de qual model deverá ser aplicado e qual view será mostrado ao usuário.
