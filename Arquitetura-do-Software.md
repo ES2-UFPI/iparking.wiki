@@ -8,7 +8,7 @@ Nesta página estão contidas informações sobre a arquitetura do Iparking.
 ### Cliente
 Camada de interação com o cliente, na qual ele terá liberdade para fazer interagir e trocar dados com o sistema de maneira simples e amigável. Essa camada terá foco na aplicação web sendo futuramente portada para mobile sendo feita com React.
 
-### Negocio
+### Negócio
 É a camada aonde será feita a logica e as operações centrais do sistema e disponibilizar através de requisições Http. Será utilizado Node js com padrão Rest e a biblioteca Prima para se comunicar com a camada de persistência de dados.
 
 ### Persistência de Dados
@@ -27,7 +27,7 @@ Padrão que será utilizada na interface será o MCV(Model/View/Controller) na q
 ### API
 Será feita utilizando o framework NodeJs na qual irá regatar os dados envidados pelo cliente no bloco de inteface e validade e processar os dados para ter o retorno adequado. Será feito com arquitetura REST API e utilizando a Object-Relational Mapping (ORM) Prima para fazer a conexão com o banco de dados e a manipulação dos dados mesmo.
 
-### Persistencia
+### Persistência
 Será utilizado um banco de dados relacional MySQL.
 
 ### Hospedagem
@@ -35,3 +35,6 @@ As 3 camadas citadas anteriormente será hospedadas em 3 diferentes maquinas dif
 
 # Diagrama de Implantação
 ![Imgur](https://i.imgur.com/2gOueD7.png)
+
+Na aplicação web, após o usuário interargir com a aplicação é feita uma requisição Http/Https para uma rota disponibilizada pela API que irá validar e processar os dados, com dados processados, irá enviar esses dados para que seja feita uma escrita de maneira adequeada no banco se utilizando também de requisições. Com isso o banco irá retornar dados que será processado e enviado de volta para o usuário usuário, já com o resultado.
+
