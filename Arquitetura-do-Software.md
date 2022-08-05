@@ -51,6 +51,7 @@ Na aplicação web, após o usuário interargir com a aplicação é feita uma r
 ### React 
 O React é uma biblioteca JavaScript de código aberto com foco em criar interfaces de usuário em páginas e aplicações web.
 * [Documentação React](https://pt-br.reactjs.org/docs/getting-started.html)
+`O React permite que os desenvolvedores escrevam suas interfaces de usuário e modelem o estado dessas interfaces de forma declarativa. Isso significa que, ao invés de descrever passo-a-passo transações em interfaces, os desenvolvedores apenas descrevem as interfaces em termos de um estado final (como uma função)`
 
 ### Node.js 
 Node.js é um software de código aberto, multiplataforma, baseado no interpretador V8do Google e que permite a execução de códigos JavaScript fora de um navegador web.
