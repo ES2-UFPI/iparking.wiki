@@ -12,7 +12,7 @@ Camada de interação com o cliente, na qual ele terá liberdade para fazer inte
 É a camada aonde será feita a logica e as operações centrais do sistema e disponibilizar através de requisições Http. Será utilizado Node js com padrão Rest e a biblioteca Prima para se comunicar com a camada de persistência de dados.
 
 ### Persistência de Dados
-Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco de dados do Mysql
+Nesta última camada é onde os dados serão persistidos. Utilizaremos o banco de dados do Mysql.
 
 ## Detalhamento dos Módulos
 ### Aplicação WEB
@@ -31,7 +31,7 @@ Será feita utilizando o framework NodeJs na qual irá regatar os dados envidado
 Será utilizado um banco de dados relacional MySQL.
 
 ### Hospedagem
-As 3 camadas citadas anteriormente será hospedadas em 3 diferentes maquinas diferentes em maquinas virtuais da Google Cloud
+As 3 camadas citadas anteriormente será hospedadas em 3 diferentes maquinas diferentes em maquinas virtuais da Google Cloud.
 
 # Padrões de Projeto
 ### Facade
@@ -52,10 +52,20 @@ Na aplicação web, após o usuário interargir com a aplicação é feita uma r
 O React é uma biblioteca JavaScript de código aberto com foco em criar interfaces de usuário em páginas e aplicações web.
 * [Documentação React](https://pt-br.reactjs.org/docs/getting-started.html)
 
-_O React permite que os desenvolvedores escrevam suas interfaces de usuário e modelem o estado dessas interfaces de forma declarativa. Isso significa que, ao invés de descrever passo-a-passo transações em interfaces, os desenvolvedores apenas descrevem as interfaces em termos de um estado final (como uma função)_
+_O React permite que os desenvolvedores escrevam suas interfaces de usuário e modelem o estado dessas interfaces de forma declarativa. Isso significa que, ao invés de descrever passo-a-passo transações em interfaces, os desenvolvedores apenas descrevem as interfaces em termos de um estado final (como uma função)._
 
 ### Node.js 
 Node.js é um software de código aberto, multiplataforma, baseado no interpretador V8 do Google e que permite a execução de códigos JavaScript fora de um navegador web.
 * [Documentação Node](https://nodejs.org/api/)
 
-_Alta capacidade de escala, suporte a várias conexões simultâneas, flexibilidade e baixo custo, sendo uma excelente opção para criar aplicações web, desde servidores para sites, até APIs e sistemas baseados em microsserviços_
+_Alta capacidade de escala, suporte a várias conexões simultâneas, flexibilidade e baixo custo, sendo uma excelente opção para criar aplicações web, desde servidores para sites, até APIs e sistemas baseados em microsserviços._
+
+### Resumo 
+
+  | Mecanismo de Design | Mecanismo de Implementação
+-- | -- | --
+Front-end | Aplicação Web | ReactJS
+Persistência | Banco de dados | SQL
+Comunicação | API | NodeJS
+Deploy | Servidor | Google Cloud Platform
+
