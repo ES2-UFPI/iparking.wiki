@@ -33,6 +33,15 @@ Será utilizado um banco de dados relacional MySQL.
 ### Hospedagem
 As 3 camadas citadas anteriormente será hospedadas em 3 diferentes maquinas diferentes em maquinas virtuais da Google Cloud
 
+# Padrões de Projeto
+### Facade
+O Padrão Facade é uma classe que oculta toda a complexidade de uma ou mais classes através de uma Facade (Fachada) 
+com isso permite desconectar a implementação do cliente de qualquer subsistema.
+
+### Singleton
+É uma classe que permite que apenas uma única instância de si seja criada e, geralmente, fornece acesso simples a essa instância.
+
+
 # Diagrama de Implantação
 ![Imgur](https://i.imgur.com/2gOueD7.png)
 
