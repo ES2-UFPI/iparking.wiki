@@ -7,3 +7,5 @@ Bem-vindo(a) à Wiki do projeto Iparking: achando a vaga ideal para você.
 * [Plano de Interações](https://github.com/ES2-UFPI/iparking/wiki/Plano-de-Interações)
 
 # Tutoriais
+
+[Página de tutoriais](https://github.com/ES2-UFPI/iparking/wiki/Tutorial)
