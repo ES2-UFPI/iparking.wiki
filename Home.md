@@ -8,4 +8,4 @@ Bem-vindo(a) à Wiki do projeto Iparking: achando a vaga ideal para você.
 
 # Tutoriais
 
-Para visualizar todos os tutoriais, confira a [Página de tutoriais](https://github.com/ES2-UFPI/iparking/wiki/Tutorial)
+Para visualizar todos os tutoriais, confira a [página de tutoriais](https://github.com/ES2-UFPI/iparking/wiki/Tutorial)
