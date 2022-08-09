@@ -17,3 +17,5 @@ Duração | 12 dias
 
 ## Papéis
 
+## História planejada do Sprint
+
