@@ -30,11 +30,11 @@ Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 <!--EndFragment-->
 </body>
 </html>
+
 ## História planejada do Sprint
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
 Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | --
