@@ -21,16 +21,15 @@ Duração | 12 dias
 
 Papel | Nome
 -- | --
-Desenvolvedor e Avaliador	[Amós Lima](https://github.com/amslimaa)
-Desenvolvedor e Avaliador	[Cláudio Matheus](https://github.com/cmatheus10)
-Desenvolvedor e Avaliador	[Jaime Gabriel](https://github.com/JaimeGAlves)
-Desenvolvedor e Avaliador	[João Pedro](https://github.com/TitusAwakes)
-Desenvolvedor e Avaliador	[José Ribamar](https://github.com/joseRibamar21)
+Desenvolvedor e Avaliador | [Amós Lima](https://github.com/amslimaa)
+Desenvolvedor e Avaliador | [Cláudio Matheus](https://github.com/cmatheus10)
+Desenvolvedor e Avaliador | [Jaime Gabriel](https://github.com/JaimeGAlves)
+Desenvolvedor e Avaliador | [João Pedro](https://github.com/TitusAwakes)
+Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 
 <!--EndFragment-->
 </body>
 </html>
-
 ## História planejada do Sprint
 
 Papel	Nome
