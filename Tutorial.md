@@ -1,3 +1,3 @@
 # Paginas
 
-* [Configurando o Ambiente](https://github.com/ES2-UFPI/iparking/wiki/NodeJS)
+* [Instalação do NodeJs](https://github.com/ES2-UFPI/iparking/wiki/NodeJS)
