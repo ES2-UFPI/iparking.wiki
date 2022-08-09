@@ -1,6 +1,9 @@
 # Atalhos
 [Interação 1](https://github.com/ES2-UFPI/iparking/wiki/Plano-de-Intera%C3%A7%C3%B5es#itera%C3%A7%C3%A3o-1)
+
 [Interação 2](https://github.com/ES2-UFPI/iparking/wiki/Plano-de-Intera%C3%A7%C3%B5es#itera%C3%A7%C3%A3o-2)
+
+[Interação 3](https://github.com/ES2-UFPI/iparking/wiki/Plano-de-Intera%C3%A7%C3%B5es#itera%C3%A7%C3%A3o-3)
 
 # Iteração 1
 
