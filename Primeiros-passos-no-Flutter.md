@@ -7,5 +7,6 @@ em seguida entre na pasta do projeto:
 `cd [nome do projeto]`
 
 para executar a aplicação base execute dentro da pasta:
+
 `flutter run` 
 
