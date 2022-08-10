@@ -1,0 +1,1 @@
+Finalizado a configuração do Flutter vamos começar o primeiro app, vá para a pasta de que você 
