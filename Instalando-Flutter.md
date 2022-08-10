@@ -1,6 +1,6 @@
 # Flutter
 
-![Flutter](https://www.swtestacademy.com/listening-http-requests-of-flutter-applications/)
+![Flutter](https://upload.wikimedia.org/wikipedia/commons/1/17/Google-flutter-logo.png)
 
 ## Windows 
 
@@ -34,3 +34,33 @@ Verifique se o flutter esta instalado corretamente em sua maquina com o comando:
 
 `flutter doctor`
 
+### Manual
+
+Baixe o seguinte pacote de instalação para obter a versão estável mais recente do Flutter SDK:
+
+[link para download](https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.0.5-stable.tar.xz)
+
+Extraia o arquivo no local desejado, extraia o arquivo:
+
+`tar xf ~/flutter_linux_3.0.5-stable.tar.xz`
+
+Configure a variavel de ambiente:
+
+`export PATH="$PATH:`pwd`/flutter/bin`
+
+
+## MacOS
+
+* Intel: [download](https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_3.0.5-stable.zip)
+
+* arm64: [download](https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/flutter_macos_arm64_3.0.5-stable.zip)
+
+Extraia o arquivo:
+
+`cd ~/development`
+
+`unzip ~/Downloads/flutter_macos_3.0.5-stable.zip`
+
+e adicione nas variáveis de ambiente:
+
+`export PATH="$PATH:`pwd`/flutter/bin`
