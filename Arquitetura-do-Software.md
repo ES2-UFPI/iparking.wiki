@@ -3,7 +3,7 @@ Nesta página estão contidas informações sobre a arquitetura do Iparking.
 # Arquitetura de Software
 ## Visão Geral
 
-![Imgur](https://i.imgur.com/V2Vb6qS.png)
+![image](https://user-images.githubusercontent.com/45271784/184038564-bf534562-606e-4a19-934a-7c6d3554b195.png)
 
 ### Cliente
 Camada de interação com o cliente, na qual ele terá liberdade para fazer interagir e trocar dados com o sistema de maneira simples e amigável. Essa camada terá foco na aplicação web sendo futuramente portada para mobile sendo feita com React.
