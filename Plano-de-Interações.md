@@ -102,10 +102,10 @@ Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 Backlog Item | Nome | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- | --
 PB-08 | Interface para navegação | Permitir que haja navegação entre as páginas através de botões e links. | #6 #7 | 68 | Amós, José Ribamar | FALSO
-PB-09 | Visao geral dos estacionandos disponíveis | Permitir que o usuario tenha acompanhamento em tempo real das vagas disponiveis | #9 #11 | 48 | Cláudio Matheus, João Pedro | FALSO
+PB-09 | Visao geral dos estacionandos disponíveis | Permitir que o usuario tenha acompanhamento em tempo real das vagas disponiveis | #9 #11 | 48 | Cláudio Matheus, José Ribamar | FALSO
 PB-10 | Selecionar o estacionamento | Escolher na interface o usuário escolha o estacionamento de desejo. | #12 #16 | 50 | Jaime Gabriel, José Ribamar | FALSO
 PB-11 | QRCode | Permitir que o usuário Cliente mostre o QRCode com os dados da sua vaga para o usuário Parceiro | #18 #20 | 24 | Amós, João Pedro | FALSO
-PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via pix ou cartão | #23 #25 | 24 | Cláudio Matheus, José Ribamar | FALSO
+PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via pix ou cartão | #23 #25 | 24 | Cláudio Matheus, João Pedro | FALSO
 PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | FALSO
 
 <!--EndFragment-->
