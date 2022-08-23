@@ -69,7 +69,7 @@ Membro | Desempenho | Avaliação
 [João Pedro](https://github.com/TitusAwakes) | Executou com êxito suas atividades. | 1.0
 [Jaime Gabriel](https://github.com/JaimeGAlves) | Executou com êxito suas atividades. | 1.0
 [Cláudio Matheus](https://github.com/cmatheus10) | Executou com êxito suas atividades. | 1.0
-[Amós Lima](https://github.com/amslimaa) | Executou com êxito suas atividades. | 1.1
+[Amós Lima](https://github.com/amslimaa) | Executou com êxito suas atividades. | 1.0
 
 <!--EndFragment-->
 </body>
@@ -214,10 +214,3 @@ PB-18 | Apagar conta Parceiro | Permitir ao usuário Parceiro  apagar ou desativ
 PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de caixa do seu estacionamento. | #40 #41 | 40 | Jaime Gabriel, João Pedro | FALSO
 
 <!--EndFragment-->
-</body>
-</html>Membro	Desempenho	Avaliação
-[José Ribamar](https://github.com/joseRibamar21)	Executou com êxito suas atividades.	1.0
-[[João Pedro](https://github.com/TitusAwakes)](https://github.com/hern4ndes)	Executou com êxito suas atividades.	1.0
-[[Jaime Gabriel](https://github.com/JaimeGAlves)](https://github.com/oliveira-leandro826)	Executou com êxito suas atividades.	1.0
-[[Cláudio Matheus](https://github.com/cmatheus10)](https://github.com/MariaTheresa1)	Executou com êxito suas atividades.	1.0
-[[Amós Lima](https://github.com/amslimaa)](https://github.com/MariaTheresa1)	Executou com êxito suas atividades.	1.1
