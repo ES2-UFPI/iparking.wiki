@@ -76,6 +76,23 @@ PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Ga
 
 Todas as atividades exceto resumo e fazer deploy da API.
 
+## Sprint Retrospective
+
+### Problemas
+
+* Ainda não é possivel consumir a API, o mesmo ainda não foi feito deploy.
+
+* A aplicação está demandando muitos processos para uma única inssue.
+
+### Ações
+
+* Dividir melhor mais ainda as inssues.
+
+* Deploy API aplicação.
+
+* Corrigir o possiveis bugs.
+
+
 # Iteração 2
 
 ## Informações do Sprint
