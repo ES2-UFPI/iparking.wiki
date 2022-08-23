@@ -58,6 +58,19 @@ PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Ga
 </body>
 </html>
 
+## Sprint Review
+
+### Planejado
+
+* Iniciar projetos fazendo entidade e relações.
+
+* Interface para navegação com google maps com estacionamentos próximos.
+
+* Mostrar dados do estacionamento e confirmar vaga selecionada.
+
+* Gerar QrCode
+
+* Resumo da hospedagem.
 
 # Iteração 2
 
