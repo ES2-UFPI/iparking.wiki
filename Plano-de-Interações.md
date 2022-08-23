@@ -15,7 +15,7 @@
 Tópicos | Informações
 -- | --
 Data de Início | 09/08/2022
-Data de Término | 21/08/2022
+Data de Término | 22/08/2022
 Total de Pontos | 22 pontos
 Duração | 12 dias
 Líder | [José Ribamar](https://github.com/joseRibamar21)
@@ -47,13 +47,12 @@ Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 
 Backlog Item | Nome | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- | --
-PB-01 | Cadastrar perfil Cliente | Permitir que um usuário Cliente se cadastre no sistema. | #4 #5 | 10 | Amós, José Ribamar | FALSO
-PB-02 | Cadastrar perfil Parceiro (Estacionamento) | Permitir que um usuário Parceiro se cadastre no sistema. | #8 #10 | 14 | Cláudio Matheus, João Pedro | FALSO
-PB-03 | Visualizar perfil Cliente | Permitir que um usuário Cliente consiga verificar o perfil cadastrado. | #13 #14 | 10 | Jaime Gabriel, José Ribamar | FALSO
-PB-04 | Visualizar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a visualização do seu perfil cadastrado no sistema. | #15 #17 | 12 | Amós, João Pedro | FALSO
-PB-05 | Editar perfil Cliente | Permitir ao usuário Cliente a edição do perfil cadastrado. | #19 #21 | 20 | Cláudio Matheus, José Ribamar | FALSO
-PB-06 | Editar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a edição do seu perfil cadastrado. | #22 #24 | 22 | Jaime Gabriel, João Pedro | FALSO
-PB-07 | Autenticar usuário | Permitir que o usuário se autentique para usar o sistema. | #26 #27 | 34 | Amós, José Ribamar | FALSO
+PB-08 | Interface para navegação | Permitir que haja navegação entre as páginas através de botões e links. | #6 #7 | 68 | Amós, José Ribamar | TRUE
+PB-09 | Visao geral dos estacionandos disponíveis | Permitir que o usuario tenha acompanhamento em tempo real das vagas disponiveis | #9 #11 | 48 | Cláudio Matheus, José Ribamar | TRUE
+PB-10 | Selecionar o estacionamento | Escolher na interface o usuário escolha o estacionamento de desejo. | #12 #16 | 50 | Jaime Gabriel, José Ribamar | TRUE
+PB-11 | QRCode | Permitir que o usuário Cliente mostre o QRCode com os dados da sua vaga para o usuário Parceiro | #18 #20 | 24 | Amós, João Pedro | TRUE
+PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via pix ou cartão | #23 #25 | 24 | Cláudio Matheus, João Pedro | TRUE
+PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | TRUE
 
 <!--EndFragment-->
 </body>
@@ -101,12 +100,13 @@ Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 
 Backlog Item | Nome | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- | --
-PB-08 | Interface para navegação | Permitir que haja navegação entre as páginas através de botões e links. | #6 #7 | 68 | Amós, José Ribamar | FALSO
-PB-09 | Visao geral dos estacionandos disponíveis | Permitir que o usuario tenha acompanhamento em tempo real das vagas disponiveis | #9 #11 | 48 | Cláudio Matheus, José Ribamar | FALSO
-PB-10 | Selecionar o estacionamento | Escolher na interface o usuário escolha o estacionamento de desejo. | #12 #16 | 50 | Jaime Gabriel, José Ribamar | FALSO
-PB-11 | QRCode | Permitir que o usuário Cliente mostre o QRCode com os dados da sua vaga para o usuário Parceiro | #18 #20 | 24 | Amós, João Pedro | FALSO
-PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via pix ou cartão | #23 #25 | 24 | Cláudio Matheus, João Pedro | FALSO
-PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | FALSO
+PB-01 | Cadastrar perfil Cliente | Permitir que um usuário Cliente se cadastre no sistema. | #4 #5 | 10 | Amós, José Ribamar | FALSO
+PB-02 | Cadastrar perfil Parceiro (Estacionamento) | Permitir que um usuário Parceiro se cadastre no sistema. | #8 #10 | 14 | Cláudio Matheus, João Pedro | FALSO
+PB-03 | Visualizar perfil Cliente | Permitir que um usuário Cliente consiga verificar o perfil cadastrado. | #13 #14 | 10 | Jaime Gabriel, José Ribamar | FALSO
+PB-04 | Visualizar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a visualização do seu perfil cadastrado no sistema. | #15 #17 | 12 | Amós, João Pedro | FALSO
+PB-05 | Editar perfil Cliente | Permitir ao usuário Cliente a edição do perfil cadastrado. | #19 #21 | 20 | Cláudio Matheus, José Ribamar | FALSO
+PB-06 | Editar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a edição do seu perfil cadastrado. | #22 #24 | 22 | Jaime Gabriel, João Pedro | FALSO
+PB-07 | Autenticar usuário | Permitir que o usuário se autentique para usar o sistema. | #26 #27 | 34 | Amós, José Ribamar | FALSO
 
 <!--EndFragment-->
 </body>
