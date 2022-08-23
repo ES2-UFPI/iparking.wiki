@@ -93,6 +93,8 @@ Todas as atividades exceto resumo e fazer deploy da API.
 * Corrigir o possiveis bugs.
 
 
+
+
 # Iteração 2
 
 ## Informações do Sprint
