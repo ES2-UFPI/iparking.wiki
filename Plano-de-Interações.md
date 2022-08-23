@@ -72,6 +72,10 @@ PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Ga
 
 * Resumo da hospedagem.
 
+### Implementado 
+
+Todas as atividades exceto resumo e fazer deploy da API.
+
 # Iteração 2
 
 ## Informações do Sprint
