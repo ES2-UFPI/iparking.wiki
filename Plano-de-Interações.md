@@ -52,7 +52,24 @@ PB-09 | Visao geral dos estacionandos disponíveis | Permitir que o usuario tenh
 PB-10 | Selecionar o estacionamento | Escolher na interface o usuário escolha o estacionamento de desejo. | #12 #16 | 50 | Jaime Gabriel, José Ribamar | TRUE
 PB-11 | QRCode | Permitir que o usuário Cliente mostre o QRCode com os dados da sua vaga para o usuário Parceiro | #18 #20 | 24 | Amós, João Pedro | TRUE
 PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via pix ou cartão | #23 #25 | 24 | Cláudio Matheus, João Pedro | TRUE
-PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | TRUE
+PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | FALSE
+
+<!--EndFragment-->
+</body>
+</html>
+
+### Avaliação de Desempenho 
+
+<html>
+<body>
+
+Membro | Desempenho | Avaliação
+-- | -- | --
+[José Ribamar](https://github.com/joseRibamar21) | Executou com êxito suas atividades. | 1.0
+[João Pedro](https://github.com/TitusAwakes) | Executou com êxito suas atividades. | 1.0
+[Jaime Gabriel](https://github.com/JaimeGAlves) | Executou com êxito suas atividades. | 1.0
+[Cláudio Matheus](https://github.com/cmatheus10) | Executou com êxito suas atividades. | 1.0
+[Amós Lima](https://github.com/amslimaa) | Executou com êxito suas atividades. | 1.1
 
 <!--EndFragment-->
 </body>
@@ -198,4 +215,9 @@ PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de 
 
 <!--EndFragment-->
 </body>
-</html>
+</html>Membro	Desempenho	Avaliação
+[José Ribamar](https://github.com/joseRibamar21)	Executou com êxito suas atividades.	1.0
+[[João Pedro](https://github.com/TitusAwakes)](https://github.com/hern4ndes)	Executou com êxito suas atividades.	1.0
+[[Jaime Gabriel](https://github.com/JaimeGAlves)](https://github.com/oliveira-leandro826)	Executou com êxito suas atividades.	1.0
+[[Cláudio Matheus](https://github.com/cmatheus10)](https://github.com/MariaTheresa1)	Executou com êxito suas atividades.	1.0
+[[Amós Lima](https://github.com/amslimaa)](https://github.com/MariaTheresa1)	Executou com êxito suas atividades.	1.1
