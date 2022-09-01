@@ -153,13 +153,12 @@ Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 
 Backlog Item | Nome | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- | --
-PB-01 | Cadastrar perfil Cliente | Permitir que um usuário Cliente se cadastre no sistema. | #4 #5 | 10 | Amós, José Ribamar | FALSO
-PB-02 | Cadastrar perfil Parceiro (Estacionamento) | Permitir que um usuário Parceiro se cadastre no sistema. | #8 #10 | 14 | Cláudio Matheus, João Pedro | FALSO
-PB-03 | Visualizar perfil Cliente | Permitir que um usuário Cliente consiga verificar o perfil cadastrado. | #13 #14 | 10 | Jaime Gabriel, José Ribamar | FALSO
-PB-04 | Visualizar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a visualização do seu perfil cadastrado no sistema. | #15 #17 | 12 | Amós, João Pedro | FALSO
-PB-05 | Editar perfil Cliente | Permitir ao usuário Cliente a edição do perfil cadastrado. | #19 #21 | 20 | Cláudio Matheus, José Ribamar | FALSO
-PB-06 | Editar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a edição do seu perfil cadastrado. | #22 #24 | 22 | Jaime Gabriel, João Pedro | FALSO
-PB-07 | Autenticar usuário | Permitir que o usuário se autentique para usar o sistema. | #26 #27 | 34 | Amós, José Ribamar | FALSO
+PB-14 | Criar vagas do estacionamento | Usuario parceiro irá criar e disponibilizar vagas do seu estacionamento para usuarios Cliente | #30 #31 | 16 | Amós, José Ribamar | FALSO
+PB-15 | Editar/Apagar vagas | Usuario parceiro irá criar editar ou apagar vagas | #32 #33 | 20 | Cláudio Matheus, João Pedro | FALSO
+PB-16 | Acompanhar vagas | Permitir ao usuário parceiro ver o fluxo das vagas que foi disponibilizadas para o sistema | #34 #35 | 36 | Jaime Gabriel, José Ribamar | FALSO
+PB-17 | Visualizar o usuário Cliente | Permitir ao usuário Parceiro visualizar o usuário Cliente que está com vaga alugada | #36 #37 | 21 | Amós, João Pedro | FALSO
+PB-18 | Apagar conta Parceiro | Permitir ao usuário Parceiro  apagar ou desativar sua propría conta | #38 #39 | 10 | Cláudio Matheus, José Ribamar | FALSO
+PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de caixa do seu estacionamento. | #40 #41 | 40 | Jaime Gabriel, João Pedro | FALSO
 
 <!--EndFragment-->
 </body>
@@ -206,11 +205,14 @@ Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 
 Backlog Item | Nome | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- | --
-PB-14 | Criar vagas do estacionamento | Usuario parceiro irá criar e disponibilizar vagas do seu estacionamento para usuarios Cliente | #30 #31 | 16 | Amós, José Ribamar | FALSO
-PB-15 | Editar/Apagar vagas | Usuario parceiro irá criar editar ou apagar vagas | #32 #33 | 20 | Cláudio Matheus, João Pedro | FALSO
-PB-16 | Acompanhar vagas | Permitir ao usuário parceiro ver o fluxo das vagas que foi disponibilizadas para o sistema | #34 #35 | 36 | Jaime Gabriel, José Ribamar | FALSO
-PB-17 | Visualizar o usuário Cliente | Permitir ao usuário Parceiro visualizar o usuário Cliente que está com vaga alugada | #36 #37 | 21 | Amós, João Pedro | FALSO
-PB-18 | Apagar conta Parceiro | Permitir ao usuário Parceiro  apagar ou desativar sua propría conta | #38 #39 | 10 | Cláudio Matheus, José Ribamar | FALSO
-PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de caixa do seu estacionamento. | #40 #41 | 40 | Jaime Gabriel, João Pedro | FALSO
+PB-01 | Cadastrar perfil Cliente | Permitir que um usuário Cliente se cadastre no sistema. | #4 #5 | 10 | Amós, José Ribamar | FALSO
+PB-02 | Cadastrar perfil Parceiro (Estacionamento) | Permitir que um usuário Parceiro se cadastre no sistema. | #8 #10 | 14 | Cláudio Matheus, João Pedro | FALSO
+PB-03 | Visualizar perfil Cliente | Permitir que um usuário Cliente consiga verificar o perfil cadastrado. | #13 #14 | 10 | Jaime Gabriel, José Ribamar | FALSO
+PB-04 | Visualizar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a visualização do seu perfil cadastrado no sistema. | #15 #17 | 12 | Amós, João Pedro | FALSO
+PB-05 | Editar perfil Cliente | Permitir ao usuário Cliente a edição do perfil cadastrado. | #19 #21 | 20 | Cláudio Matheus, José Ribamar | FALSO
+PB-06 | Editar perfil Parceiro (Estacionamento) | Permitir a um usuário Parceiro a edição do seu perfil cadastrado. | #22 #24 | 22 | Jaime Gabriel, João Pedro | FALSO
+PB-07 | Autenticar usuário | Permitir que o usuário se autentique para usar o sistema. | #26 #27 | 34 | Amós, José Ribamar | FALSO
+
+
 
 <!--EndFragment-->
