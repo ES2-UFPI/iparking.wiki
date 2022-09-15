@@ -119,10 +119,10 @@ Todas as atividades exceto resumo e fazer deploy da API.
 
 Tópicos | Informações
 -- | --
-Data de Início | 22/08/2022
-Data de Término | 13/09/2022
+Data de Início | 01/09/2022
+Data de Término | 15/09/2022
 Total de Pontos | 60 pontos
-Duração | 22 dias
+Duração | 15 dias
 Líder | [Amós Lima](https://github.com/amslimaa)
 
 <!--EndFragment-->
@@ -165,11 +165,11 @@ PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de 
 
 Membro | Desempenho | Avaliação
 -- | -- | --
-[José Ribamar](https://github.com/joseRibamar21) |  |
-[João Pedro](https://github.com/TitusAwakes) | |
-[Jaime Gabriel](https://github.com/JaimeGAlves) | |
-[Cláudio Matheus](https://github.com/cmatheus10) | | 
-[Amós Lima](https://github.com/amslimaa) | | 
+[José Ribamar](https://github.com/joseRibamar21) | Executou com êxito suas atividades. | 1.0
+[João Pedro](https://github.com/TitusAwakes) | Executou com êxito suas atividades. | 1.0
+[Jaime Gabriel](https://github.com/JaimeGAlves) | Executou com êxito suas atividades. | 1.0
+[Cláudio Matheus](https://github.com/cmatheus10) | Executou com êxito suas atividades. | 1.0
+[Amós Lima](https://github.com/amslimaa) | Executou com êxito suas atividades. | 1.0
 
 ## Sprint Review
 
