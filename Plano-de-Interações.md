@@ -175,13 +175,32 @@ Membro | Desempenho | Avaliação
 
 ### Planejado
 
+* Fazer deploy da API.
+
+* Fazer o web app.
+
+* Integrar tela de navegação com a API.
+
+* Gerar QR Code.
+
 ### Implementado 
+
+Todas as atividades planejadas, exceto algumas rotas.
 
 ## Sprint Retrospective
 
 ### Problemas
 
+* A aplicação está com alguns erros de modelagem, causando issues em excesso e desorganização na implementação.
+
 ### Ações
+
+* Corrigir o possíveis bugs.
+
+* Organizar as issues para melhor desenvolvimento e organização da equipe.
+
+
+
 
 # Iteração 3
 
