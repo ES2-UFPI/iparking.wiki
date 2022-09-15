@@ -98,15 +98,15 @@ Todas as atividades exceto resumo e fazer deploy da API.
 
 * Ainda não é possivel consumir a API, o mesmo ainda não foi feito deploy.
 
-* A aplicação está demandando muitos processos para uma única inssue.
+* A aplicação está demandando muitos processos para uma única issue.
 
 ### Ações
 
-* Dividir melhor mais ainda as inssues.
+* Dividir melhor as issues.
 
 * Deploy API aplicação.
 
-* Corrigir o possiveis bugs.
+* Corrigir o possíveis bugs.
 
 
 
