@@ -163,6 +163,26 @@ PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de 
 </body>
 </html>
 
+Membro | Desempenho | Avaliação
+-- | -- | --
+[José Ribamar](https://github.com/joseRibamar21) |  |
+[João Pedro](https://github.com/TitusAwakes) | |
+[Jaime Gabriel](https://github.com/JaimeGAlves) | |
+[Cláudio Matheus](https://github.com/cmatheus10) | | 
+[Amós Lima](https://github.com/amslimaa) | | 
+
+## Sprint Review
+
+### Planejado
+
+### Implementado 
+
+## Sprint Retrospective
+
+### Problemas
+
+### Ações
+
 # Iteração 3
 
 ## Informações do Sprint
