@@ -152,12 +152,12 @@ Desenvolvedor e Avaliador | [José Ribamar](https://github.com/joseRibamar21)
 
 Backlog Item | Nome | Atividade | Issues | Pontos | Responsável | Finalizada
 -- | -- | -- | -- | -- | -- | --
-PB-14 | Criar vagas do estacionamento | Usuario parceiro irá criar e disponibilizar vagas do seu estacionamento para usuarios Cliente | #30 #31 | 16 | Amós, José Ribamar | FALSO
+PB-14 | Criar vagas do estacionamento | Usuario parceiro irá criar e disponibilizar vagas do seu estacionamento para usuarios Cliente | #30 #31 | 16 | Amós, José Ribamar | TRUE
 PB-15 | Editar/Apagar vagas | Usuario parceiro irá criar editar ou apagar vagas | #32 #33 | 20 | Cláudio Matheus, João Pedro | FALSO
-PB-16 | Acompanhar vagas | Permitir ao usuário parceiro ver o fluxo das vagas que foi disponibilizadas para o sistema | #34 #35 | 36 | Jaime Gabriel, José Ribamar | FALSO
-PB-17 | Visualizar o usuário Cliente | Permitir ao usuário Parceiro visualizar o usuário Cliente que está com vaga alugada | #36 #37 | 21 | Amós, João Pedro | FALSO
-PB-18 | Apagar conta Parceiro | Permitir ao usuário Parceiro  apagar ou desativar sua propría conta | #38 #39 | 10 | Cláudio Matheus, José Ribamar | FALSO
-PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de caixa do seu estacionamento. | #40 #41 | 40 | Jaime Gabriel, João Pedro | FALSO
+PB-16 | Acompanhar vagas | Permitir ao usuário parceiro ver o fluxo das vagas que foi disponibilizadas para o sistema | #34 #35 | 36 | Jaime Gabriel, José Ribamar | TRUE
+PB-17 | Visualizar o usuário Cliente | Permitir ao usuário Parceiro visualizar o usuário Cliente que está com vaga alugada | #36 #37 | 21 | Amós, João Pedro | TRUE
+PB-18 | Apagar conta Parceiro | Permitir ao usuário Parceiro  apagar ou desativar sua propría conta | #38 #39 | 10 | Cláudio Matheus, José Ribamar | TRUE
+PB-19 | Relatorios | Permitir ao usuário Parceiro ver relatiorio de fluxo e de caixa do seu estacionamento. | #40 #41 | 40 | Jaime Gabriel, João Pedro | TRUE
 
 <!--EndFragment-->
 </body>
