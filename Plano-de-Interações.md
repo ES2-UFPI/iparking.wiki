@@ -210,10 +210,10 @@ Todas as atividades planejadas, exceto algumas rotas.
 
 Tópicos | Informações
 -- | --
-Data de Início | 13/09/2022
-Data de Término | 03/10/2022
+Data de Início | 27/09/2022
+Data de Término | 06/10/2022
 Total de Pontos | 30 pontos
-Duração | 20 dias
+Duração | 10 dias
 Líder | [Jaime Gabriel](https://github.com/JaimeGAlves)
 
 <!--EndFragment-->
