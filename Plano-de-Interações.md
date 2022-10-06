@@ -253,6 +253,12 @@ PB-07 | Autenticar usuário | Permitir que o usuário se autentique para usar o 
 PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via pix ou cartão | #23 #25 | 24 | Cláudio Matheus, João Pedro | TRUE
 PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | TRUE
 
-
+Nome | Refactor | Issues
+-- | -- | --
+[Jaime Gabriel](https://github.com/JaimeGAlves) | Correções no código e no Pull Request | #68
+[Cláudio Matheus](https://github.com/cmatheus10) | Correções no código e no Pull Request | #87
+[Amós Lima](https://github.com/amslimaa) | Correções no código e no Pull Request | #19 #84
+[José Ribamar](https://github.com/joseRibamar21) | Correções no código | #79
+[João Pedro](https://github.com/TitusAwakes) | Correções no código e reorganização das Issues | #83 #84
 
 <!--EndFragment-->
