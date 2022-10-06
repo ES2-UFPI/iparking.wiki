@@ -266,3 +266,11 @@ Nome | Refactor | Issues
 [João Pedro](https://github.com/TitusAwakes) | Correções no código e reorganização das Issues | #83 #84
 
 <!--EndFragment-->
+
+### Padrões de projetos utilizados 
+<html>
+<body>
+
+
+
+<!--EndFragment-->
