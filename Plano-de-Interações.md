@@ -262,7 +262,7 @@ Nome | Refactor | Issues
 [Jaime Gabriel](https://github.com/JaimeGAlves) | Correções no código e no Pull Request | #68
 [Cláudio Matheus](https://github.com/cmatheus10) | Correções no código e no Pull Request | #87
 [Amós Lima](https://github.com/amslimaa) | Correções no código e no Pull Request | #19 #84
-[José Ribamar](https://github.com/joseRibamar21) | Correções no código | #79
+[José Ribamar](https://github.com/joseRibamar21) | Correções no código e reorganização do trabalho | #79
 [João Pedro](https://github.com/TitusAwakes) | Correções no código e reorganização das Issues | #83 #84
 
 <!--EndFragment-->
