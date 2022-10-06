@@ -254,7 +254,6 @@ PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via 
 PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | TRUE
 
 ### Refactor 
-
 <html>
 <body>
 
