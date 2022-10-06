@@ -253,6 +253,40 @@ PB-07 | Autenticar usuário | Permitir que o usuário se autentique para usar o 
 PB-12 | Definir os métodos de pagamento | Permitir pagamento pelo sistema, via pix ou cartão | #23 #25 | 24 | Cláudio Matheus, João Pedro | TRUE
 PB-13 | Resumo do aluguel | Mostrar resumo do aluguel. | #28 #29 | 12 | Jaime Gabriel, João Pedro | TRUE
 
+</body>
+</html>
+
+Membro | Desempenho | Avaliação
+-- | -- | --
+[José Ribamar](https://github.com/joseRibamar21) | Executou com êxito suas atividades. | 1.0
+[João Pedro](https://github.com/TitusAwakes) | Executou com êxito suas atividades. | 1.0
+[Jaime Gabriel](https://github.com/JaimeGAlves) | Executou com êxito suas atividades. | 1.0
+[Cláudio Matheus](https://github.com/cmatheus10) | Executou com êxito suas atividades. | 1.0
+[Amós Lima](https://github.com/amslimaa) | Executou com êxito suas atividades. | 1.0
+
+## Sprint Review
+
+### Planejado
+
+* Rotas que não foram criadas na Iteração 2. 
+
+* Corrigir o possíveis bugs.
+
+* Organizar as issues para melhor desenvolvimento e organização da equipe.
+
+* Criação de CRUDs e autenticações.
+
+### Implementado 
+
+Todas as atividades planejadas foram implementadas.
+
+## Sprint Retrospective
+
+### Problemas
+
+* A aplicação continuou com alguns erros de modelagem, causando issues confusas e desorganização na implementação.
+
+
 ### Refactor 
 <html>
 <body>
