@@ -306,7 +306,7 @@ Nome | Refactor | Issues
 <body>
 
 Foi utilizada a arquitetura de projeto MVC para construção da aplicação no front-end da mesma. Os models foram definidos na pasta ```iparking_app/lib/data```, enquanto os views e controllers de cada entidade foram definidos em ```iparking_app/lib/ui/pages/*```.
-Já os padrões de projeto, foram utilizados alguns, podendo citar no front-end: Singleton, Factory, Builder e Prototype.
+Já os padrões de projeto, foram utilizados alguns, podendo citar no front-end: Singleton, Factory e Prototype.
 No back-end, utilizamos: Interface e Adapter.
 
 <!--EndFragment-->
