@@ -35,10 +35,10 @@ A implementação ocorreu com sucesso. Como não há utilização de uma API de 
 
 1. Seleciona-se que o usuário deseja realizar o pagamento de sua vaga
 2. Escolhe-se o método de pagamento desejado, entre Cartão de Crédito, Pix e Dinheiro em Espécie.
-2.1. No caso do Cartão de Crédito, a aplicação pede os dados do cartão, que devem ser inseridos seguindo um padrão pré-definido.
-2.2. Depois da inserção dos dados do cartão, a aplicação mostra um resumo do pagamento, com o valor e o método selecionado.
-3. Caso seja escolhido Pix, uma tela com um código Pix para utilização em um aplicativo de pagamentos é mostrada.
-4. No caso do dinheiro em espécie, a aplicação instrui o usuário a procurar um terminal ou a recepção do local para pagamento.
+3. No caso do Cartão de Crédito, a aplicação pede os dados do cartão, que devem ser inseridos seguindo um padrão pré-definido.
+4. Depois da inserção dos dados do cartão, a aplicação mostra um resumo do pagamento, com o valor e o método selecionado.
+5. Caso seja escolhido Pix, uma tela com um código Pix para utilização em um aplicativo de pagamentos é mostrada.
+6. No caso do dinheiro em espécie, a aplicação instrui o usuário a procurar um terminal ou a recepção do local para pagamento.
 
 Abaixo, prints da aplicação em funcionamento.
 
