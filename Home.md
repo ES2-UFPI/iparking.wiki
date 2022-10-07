@@ -9,3 +9,7 @@ Bem-vindo(a) à Wiki do projeto Iparking: achando a vaga ideal para você.
 # Tutoriais
 
 Para visualizar todos os tutoriais, confira a [página de tutoriais](https://github.com/ES2-UFPI/iparking/wiki/Tutorial)
+
+# Exame final
+
+* [João Pedro Gomes Carvalho](https://github.com/ES2-UFPI/iparking/wiki/Desenvolvimento-de-Feature-como-Exame-Final---Jo%C3%A3o-Pedro-Gomes-Carvalho)
