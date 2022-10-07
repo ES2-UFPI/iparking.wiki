@@ -25,7 +25,7 @@ Duas issues específicas possuem relação com a feature:
 
 ### Testes
 
-Foi utilizada a framework de testes disponibilizada pelo próprio Flutter na construção dos testes unitários. Assim como a framework demonstrada na disciplina, sua utilização é simples: cria-se uma pasta nomeada ```test``` na raiz do projeto, onde os arquivos de teste ficarão. Foram feitos seis testes no total, todos com o foco de validar as informações inseridas por um usuário durante o pagamento por cartão de crédito. Os testes estão linkados com a issue [#88](https://github.com/ES2-UFPI/iparking/tree/88-adicionar-testes-de-validacao-de-dados-de-pagamento).
+Foi utilizada a framework de testes disponibilizada pelo próprio Flutter na construção dos testes unitários. Assim como a framework demonstrada na disciplina, sua utilização é simples: cria-se uma pasta nomeada ```test``` na raiz do projeto, onde os arquivos de teste ficarão. Foram feitos seis testes no total, todos com o foco de validar as informações inseridas por um usuário durante o pagamento por cartão de crédito. Os testes estão linkados com a issue [#88](https://github.com/ES2-UFPI/iparking/issues/88).
 
 ![image](https://user-images.githubusercontent.com/96900706/194651986-bbf67d58-7daf-478b-a093-dbb91c2100f2.png)
 
