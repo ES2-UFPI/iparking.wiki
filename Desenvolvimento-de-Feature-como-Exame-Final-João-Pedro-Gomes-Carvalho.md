@@ -31,7 +31,7 @@ Foi utilizada a framework de testes disponibilizada pelo próprio Flutter na con
 
 ## Resultados
 
-A implementação ocorreu com sucesso. Como não há utilização de uma API de terceiros para pagamentos de cartão de crédito, o trabalho focou-se quase que completamente no front-end, que simula o processo de inserção de dados do cartão. Seu funcionamento se dá com o seguinte fluxo:
+A implementação ocorreu com sucesso. Seu funcionamento se dá com o seguinte fluxo:
 
 1. Seleciona-se que o usuário deseja realizar o pagamento de sua vaga
 2. Escolhe-se o método de pagamento desejado, entre Cartão de Crédito, Pix e Dinheiro em Espécie.
