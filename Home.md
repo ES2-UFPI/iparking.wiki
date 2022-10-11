@@ -13,3 +13,5 @@ Para visualizar todos os tutoriais, confira a [página de tutoriais](https://git
 # Exame final
 
 * [João Pedro Gomes Carvalho](https://github.com/ES2-UFPI/iparking/wiki/Desenvolvimento-de-Feature-como-Exame-Final-Jo%C3%A3o-Pedro-Gomes-Carvalho)
+
+* [Amós Lima Magalhães](https://github.com/ES2-UFPI/iparking/wiki/PB-07)
