@@ -1,10 +1,9 @@
-# Desenvolvimento de Feature como Exame Final - João Pedro Gomes Carvalho
+# Desenvolvimento de Feature como Exame Final - Jaime Gabriel Alves Pereira
 ## Introdução
 
-Como avaliação final, foi escolhida a funcionalidade "Definir os métodos de pagamento" descrita no Product Backlog (PB-12). O objetivo da feature é:
-1. Permitir que um usuário realize o pagamento do estacionamento utilizando cartão de crédito.
-2. Permitir que um usuário realize o pagamento do estacionamento utilizando PIX.
-3. Permitir que um usuário realize o pagamento do estacionamento utilizando dinheiro em espécie (em um terminal físico). No caso deste, apenas uma mensagem instruindo o cliente a seguir para um terminal é exibida. 
+Como avaliação final, foi escolhida a funcionalidade "Relatórios" descrita no Product-Backlog (PB-19). O objetivo da feature é:
+1. Permitir que um usuário tenha um relatório de todos os estacionamentos visitados, com seus respectivos custos.
+2. Permitir que um estacionamento tenha um relatório com todas as suas entradas e, se preferir, de maneira detalhada.
 
 Como o primeiro requer uma API de terceiros, sua funcionalidade foi apenas mockada, enquanto para o segundo foi utilizada uma API para gerar códigos de QR Code no formato do PIX a partir de uma chave pré-cadastrada. 
 
