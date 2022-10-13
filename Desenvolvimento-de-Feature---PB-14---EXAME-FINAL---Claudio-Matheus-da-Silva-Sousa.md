@@ -5,7 +5,7 @@ A funcionalidade escolhida foi "Criar vagas do estacionamento" com descrição n
 1. PERMITIR QUE O USUARIO PARCEIRO (ESTACIONAMENTO), CRIE E DISPONIBILIZE AS VAGAS NÃO OCUPADAS PARA O USUARIO CLIENTE(MOTORISTA).
 2. PERMITIR QUE O USUARIO CLIENTE(MOTORISTA), TENHA DISPONIBILIDADE DAS VAGAS NÃO OCUPADAS  
 1--------------
-
+A aplicação irá utilizar da a API do iParking para pegar os dados dos estacionamentos cadastrados e números de vagas disponíveis, o usuário parceiro irá fazer o controle manualmente das vagas disponíveis para disponibiliza-las aos usuários clientes.
 1---------------
 ## Construção 
 
