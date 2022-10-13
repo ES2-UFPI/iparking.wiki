@@ -20,7 +20,7 @@ Foram utilizadas 2 issues para o desenvolvimento principal:
 | Issue  | Relevância | Branch |
 | ------------- | ------------- | ------------- |
 | [#40](https://github.com/ES2-UFPI/iparking/issues/40)  | Desenvolvimento do backend da Feature principal | [40-Relatorios-Back](https://github.com/ES2-UFPI/iparking/tree/40-Relatorios-Back)
-| [#41](https://github.com/ES2-UFPI/iparking/issues/41)  | Desenvolvimento do frontend da Feature principal | [40-Relatorios-Front](https://github.com/ES2-UFPI/iparking/tree/41-Relatorios-Front)
+| [#41](https://github.com/ES2-UFPI/iparking/issues/41)  | Desenvolvimento do frontend da Feature principal | [41-Relatorios-Front](https://github.com/ES2-UFPI/iparking/tree/41-Relatorios-Front)
 
 ### Testes
 
