@@ -1,7 +1,7 @@
 .# Desenvolvimento de Feature como Exame Final - Claudio Matheus da Silva Sousa
 ## Introdução
 
-A FUNCIONALIDADE ESCOLHIDA FOI A "Criar vagas do estacionamento" com descrição no Product Backlog (PB-14). O objetivo da feature é:
+A funcionalidade escolhida foi "Criar vagas do estacionamento" com descrição no Product Backlog (PB-14). O objetivo da feature é:
 - PERMITIR QUE O USUARIO PARCEIRO (ESTACIONAMENTO), CRIE E DISPONIBILIZE AS VAGAS NÃO OCUPADAS PARA O USUARIO CLIENTE(MOTORISTA). 
 1--------------
 
