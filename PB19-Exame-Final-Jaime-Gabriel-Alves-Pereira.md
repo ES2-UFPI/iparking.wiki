@@ -5,22 +5,22 @@ Como avaliação final, foi escolhida a funcionalidade "Relatórios" descrita no
 1. Permitir que um usuário tenha um relatório de todos os estacionamentos visitados, com seus respectivos custos.
 2. Permitir que um estacionamento tenha um relatório com todas as suas entradas e, se preferir, de maneira detalhada.
 
-Como o primeiro requer uma API de terceiros, sua funcionalidade foi apenas mockada, enquanto para o segundo foi utilizada uma API para gerar códigos de QR Code no formato do PIX a partir de uma chave pré-cadastrada. 
+A aplicação utiliza a própria API do iParking para buscar os dados de usuários e estacionamento cadastrados, mostrando os dados gerados por seus respectivos usuários. 
 
 ## Construção 
 
 ### Arquitetura principal
 
-Assim como o resto do projeto, foi utilizada a ferramenta Flutter para desenvolvimento da atividade, aproveitando das características da arquitetura MVC para separação adequada de cada parte do sistema em Model - View - Controller. 
+Como houve necessidade de criação e edição de rotas, foi utilizado Node.JS na parte do backend. Já na parte da impressão dos relatórios em si ou seja, no frontend, foi utilizado Flutter. O banco de dados utilizado para armazenar as informações foi o MySQL. A arquitetura utilizada foi a MVC para separação adequada de cada parte do sistema em Model - View - Controller. Os padrões de projeto utilizados na parte do backend foram: Interface e Adapter. Já no frontend, os padrões de projeto utilizados foram os seguintes: Singleton, Factory e Prototype.
 
 ### Issues
 
-Duas issues específicas possuem relação com a feature:
+Foram utilizadas 2 issues para o desenvolvimento principal:
 
 | Issue  | Relevância | Branch |
 | ------------- | ------------- | ------------- |
-| [#25](https://github.com/ES2-UFPI/iparking/issues/25)  | Desenvolvimento principal da feature  | [25-adicionar-metodos-de-pagamento](https://github.com/ES2-UFPI/iparking/tree/25-adicionar-metodos-de-pagamento)
-| [#88](https://github.com/ES2-UFPI/iparking/issues/88)  | Desenvolvimento de testes unitários da feature | [88-adicionar-testes-de-validacao-de-dados-de-pagamento](https://github.com/ES2-UFPI/iparking/tree/88-adicionar-testes-de-validacao-de-dados-de-pagamento)
+| [#40](https://github.com/ES2-UFPI/iparking/issues/40)  | Desenvolvimento do backend da Feature principal | [40-Relatorios-Back](https://github.com/ES2-UFPI/iparking/tree/40-Relatorios-Back)
+| [#41](https://github.com/ES2-UFPI/iparking/issues/41)  | Desenvolvimento do frontend da Feature principal | [40-Relatorios-Front](https://github.com/ES2-UFPI/iparking/tree/41-Relatorios-Front)
 
 ### Testes
 
