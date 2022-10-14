@@ -24,14 +24,14 @@ Foi utilizada a ferramenta Flutter para desenvolvimento da atividade do frontend
 
 a implementação foi concluída com sucesso.
 
-## fluxo
+## Fluxo
 
 1.Usuário parceiro clica no ícone (estacionamento)
 2.clica no icone de vagas que é o ultimo item, abaixo de opções.
 3.clina na barra de seleção de quantidade de de vagas, e clica em confirmar
 4. Após a confirmação, é atualizado o numero de vagas disponível no estacionamento
 
-## imagens da aplicação em funcionamento.
+## Imagens da aplicação em funcionamento.
 
 
 | Tela  | Imagem |
