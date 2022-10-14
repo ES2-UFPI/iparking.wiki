@@ -27,8 +27,8 @@ Duas issues específicas possuem relação com a feature:
 | Tela  | Imagem |
 | ------------- | ------------- |
 | Tela Principal  | <img src="https://i.imgur.com/7y4SX1R.jpg" width=35% height=35%> |
-| Tela do estacionamento | <img src="https://user-images.githubusercontent.com/96900706/194653504-f7f108b4-4f9c-4862-a0a0-e5f4c11cc8b4.png" width=35% height=35%> |
-| Tela do controle de vagas do estacionamento  | <img src="https://user-images.githubusercontent.com/96900706/194653550-84e78bc0-c93c-4d81-9cc9-0ca2e954db70.png" width=35% height=35%> |
+| Tela do estacionamento | <img src="https://i.imgur.com/bVMi3yO.jpg" width=35% height=35%> |
+| Tela do controle de vagas do estacionamento  | <img src="https://i.imgur.com/uK4qQ8v.jpg" width=35% height=35%> |
 
 2-----------
 ### Vídeo de demonstração da aplicação 
