@@ -43,7 +43,7 @@ Abaixo, vídeo demonstrando o funcionamento:
 
 https://drive.google.com/file/d/1HB6rdgHQ2oTF5ux5YZCIMEkwcUSsePck/view?usp=sharing
 
-Passos para utilizar o mesmo:
+## Passos para utilizar o mesmo:
 
 1. Selecione o tipo de usuário:
 
