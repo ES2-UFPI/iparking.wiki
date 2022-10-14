@@ -46,11 +46,14 @@ https://drive.google.com/file/d/1HB6rdgHQ2oTF5ux5YZCIMEkwcUSsePck/view?usp=shari
 Passos para utilizar o mesmo:
 
 1. Selecione o tipo de usuário:
+
 ![Imagem 3](https://i.imgur.com/Z6Bj6QT.png)
 
 2. Ao entrar, já vai estar disponível o relatório geral mostrando os dados:
+
 ![Imagem 4](https://i.imgur.com/Qofx6gT.png)
 
 3. Para detalhar o mesmo, clique no relatório geral:
 Obs: Se tiver "Em progresso..." significa que o cliente ainda está no estacionamento.
+
 ![Imagem 5](https://i.imgur.com/DJTzq4U.png)
