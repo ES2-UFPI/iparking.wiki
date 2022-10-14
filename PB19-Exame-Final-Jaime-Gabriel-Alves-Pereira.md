@@ -54,6 +54,7 @@ Passos para utilizar o mesmo:
 ![Imagem 4](https://i.imgur.com/Qofx6gT.png)
 
 3. Para detalhar o mesmo, clique no relatório geral:
+
 Obs: Se tiver "Em progresso..." significa que o cliente ainda está no estacionamento.
 
 ![Imagem 5](https://i.imgur.com/DJTzq4U.png)
