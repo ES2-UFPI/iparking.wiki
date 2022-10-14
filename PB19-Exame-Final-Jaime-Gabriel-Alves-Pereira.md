@@ -26,8 +26,7 @@ Foram utilizadas 2 issues para o desenvolvimento principal:
 
 Nos testes foi utilizada a ferramenta do próprio GitHub, Actions. O teste é simples e testa apenas a build.
 
-![image](https://imgur.com/1p9z6dB)
-<img src="https://imgur.com/1p9z6dB" width=35% height=35%>
+![image](https://imgur.com/a/iiOhsGq)
 ![image](https://imgur.com/fcgGGyw)
 
 ## Resultados
