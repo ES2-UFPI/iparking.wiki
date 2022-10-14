@@ -20,7 +20,7 @@ Foi utilizada a ferramenta Flutter para desenvolvimento da atividade do frontend
 | [#30](https://github.com/ES2-UFPI/iparking/issues/30)  | Desenvolvimento principal do backend  | [quantEstacionamento](https://github.com/ES2-UFPI/iparking/tree/quantEstacionamento)
 | [#31](https://github.com/ES2-UFPI/iparking/issues/31)  | Desenvolvimento principal do frontend | [quantEstacionamento-front](https://github.com/ES2-UFPI/iparking/tree/quantEstacionamento-front)
 
-## Resultados/Documentação
+## Resultados
 
 a implementação foi concluída com sucesso.
 
