@@ -26,10 +26,10 @@ Duas issues específicas possuem relação com a feature:
 
 | Tela  | Imagem |
 | ------------- | ------------- |
-| Tela Principal  | <img src="https://i.imgur.com/7y4SX1R.jpg" width=35% height=35%> |
+| Tela Principal  | <img src="https://i.imgur.com/7y4SX1R.jpg" width=35% height=55%> |
 | Tela do estacionamento | <img src="https://i.imgur.com/bVMi3yO.jpg" width=35% height=35%> |
 | Tela do controle de vagas do estacionamento  | <img src="https://i.imgur.com/uK4qQ8v.jpg" width=35% height=35%> |
 
-2-----------
+
 ### Vídeo de demonstração da aplicação 
 https://drive.google.com/file/d/1VJRpXQ9FbG6lUXmJQWjGxKIMobb7dgMC/view?usp=sharing
