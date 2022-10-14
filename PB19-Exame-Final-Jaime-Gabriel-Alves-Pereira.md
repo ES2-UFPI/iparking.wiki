@@ -1,5 +1,5 @@
 # Desenvolvimento de Feature como Exame Final - Jaime Gabriel Alves Pereira
-## Introdução
+## Sobre as funcionalidades
 
 Como avaliação final, foi escolhida a funcionalidade "Relatórios" descrita no Product-Backlog (PB-19). O objetivo da feature é:
 1. Permitir que um usuário tenha um relatório de todos os estacionamentos visitados, com seus respectivos custos.
@@ -7,7 +7,7 @@ Como avaliação final, foi escolhida a funcionalidade "Relatórios" descrita no
 
 A aplicação utiliza a própria API do iParking para buscar os dados de usuários e estacionamento cadastrados, mostrando os dados gerados por seus respectivos usuários. 
 
-## Construção 
+## Sobre os conceitos e ferramentas
 
 ### Arquitetura principal
 
@@ -29,7 +29,7 @@ Nos testes foi utilizada a ferramenta do próprio GitHub, Actions. O teste é si
 ![Imagem 1](https://i.imgur.com/1p9z6dB.png)
 ![Imagem 2](https://i.imgur.com/fcgGGyw.png)
 
-## Resultados
+## Sobre a documentação
 
 A implementação aconteceu de forma satisfatória e seguiu o seguinte fluxo:
 
