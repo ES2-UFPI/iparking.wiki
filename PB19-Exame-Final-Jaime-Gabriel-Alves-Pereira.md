@@ -27,6 +27,7 @@ Foram utilizadas 2 issues para o desenvolvimento principal:
 Nos testes foi utilizada a ferramenta do próprio GitHub, Actions. O teste é simples e testa apenas a build.
 
 (https://imgur.com/fcgGGyw)
+![Imagem 2](https://imgur.com/fcgGGyw)
 
 ## Resultados
 
