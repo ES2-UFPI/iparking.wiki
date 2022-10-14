@@ -1,4 +1,4 @@
-## Introdução
+## Funcionalidade e relevância 
 
 A funcionalidade escolhida foi "Criar vagas do estacionamento" com descrição no Product Backlog (PB-14). O objetivo da feature é:
 1. Permitir que o usuário parceiro (estacionamento), crie e disponibilize as vagas não ocupadas para o usuário cliente(motorista).
@@ -10,18 +10,28 @@ A aplicação irá utilizar da a API do iParking para pegar os dados dos estacio
 
 ### Arquitetura principal
 
-Foi utilizada a ferramenta Flutter para desenvolvimento da atividade do frontend e JS para a implementação backend
+Foi utilizada a ferramenta Flutter para desenvolvimento da atividade do frontend e JS para a implementação backend. Além de ultilizar banco de dados MySQL para armazenar as informações contidas na aplicação.
 
 ### Issues
 
-Duas issues específicas possuem relação com a feature:
 
 | Issue  | Relevância | Branch |
 | ------------- | ------------- | ------------- |
 | [#30](https://github.com/ES2-UFPI/iparking/issues/30)  | Desenvolvimento principal do backend  | [quantEstacionamento](https://github.com/ES2-UFPI/iparking/tree/quantEstacionamento)
 | [#31](https://github.com/ES2-UFPI/iparking/issues/31)  | Desenvolvimento principal do frontend | [quantEstacionamento-front](https://github.com/ES2-UFPI/iparking/tree/quantEstacionamento-front)
 
-### imagens da aplicação em funcionamento.
+## Resultados/Documentação
+
+a implementação foi concluída com sucesso.
+
+## fluxo
+
+1.Usuário parceiro clica no ícone (estacionamento)
+2.clica no icone de vagas que é o ultimo item, abaixo de opções.
+3.clina na barra de seleção de quantidade de de vagas, e clica em confirmar
+4. Após a confirmação, é atualizado o numero de vagas disponível no estacionamento
+
+## imagens da aplicação em funcionamento.
 
 
 | Tela  | Imagem |
