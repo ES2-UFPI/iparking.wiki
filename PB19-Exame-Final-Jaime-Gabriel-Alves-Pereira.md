@@ -42,11 +42,4 @@ A implementação aconteceu de forma satisfatória e seguiu o seguinte fluxo:
 Abaixo, vídeo demonstrando o funcionamento:
 
 
-| Tela  | Imagem |
-| ------------- | ------------- |
-| Tela Principal de Pagamentos  | <img src="https://user-images.githubusercontent.com/96900706/194653455-c96117ae-a81b-4a70-849b-a2d21393181c.png" width=35% height=35%> |
-| Tela de Pagamento por Pix  | <img src="https://user-images.githubusercontent.com/96900706/194653478-0dc9e726-7d93-44b4-bc36-499c1d141471.png" width=35% height=35%> |
-| Tela de Pagamento por Espécie  | <img src="https://user-images.githubusercontent.com/96900706/194653504-f7f108b4-4f9c-4862-a0a0-e5f4c11cc8b4.png" width=35% height=35%> |
-| Tela de Pagamento por Cartão - Adicionar Dados  | <img src="https://user-images.githubusercontent.com/96900706/194669323-a64d06d2-9c06-4b77-ad23-0296b3d4d42e.png" width=35% height=35%> |
-| Tela de Pagamento por Cartão - Confirmação  | <img src="https://user-images.githubusercontent.com/96900706/194653550-84e78bc0-c93c-4d81-9cc9-0ca2e954db70.png" width=35% height=35%> |
-| Tela de Pagamento por Cartão - Fim do Pagamento  | <img src="https://user-images.githubusercontent.com/96900706/194653566-734676c3-2ab4-4636-9ff7-1e70e9e7d25e.png" width=35% height=35%>|
+
