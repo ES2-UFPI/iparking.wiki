@@ -46,7 +46,3 @@ Abaixo, prints da aplicação em funcionamento.
 ### Dados da baixa do ticket
 <img src="https://user-images.githubusercontent.com/45271784/195739060-dcf40903-8298-4055-9f03-4279bfd7fd32.png" width=35% height=35%>
 
-# Link do video demonstração
-[Link do video](https://drive.google.com/file/d/14hXdYXeY2nfpKu0syPtg-KhK00XwzdfW/view?usp=sharing)
-
-
