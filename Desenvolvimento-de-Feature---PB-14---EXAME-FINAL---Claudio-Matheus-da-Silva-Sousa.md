@@ -1,8 +1,8 @@
 ## Introdução
 
 A funcionalidade escolhida foi "Criar vagas do estacionamento" com descrição no Product Backlog (PB-14). O objetivo da feature é:
-1. PERMITIR QUE O USUARIO PARCEIRO (ESTACIONAMENTO), CRIE E DISPONIBILIZE AS VAGAS NÃO OCUPADAS PARA O USUARIO CLIENTE(MOTORISTA).
-2. PERMITIR QUE O USUARIO CLIENTE(MOTORISTA), TENHA DISPONIBILIDADE DAS VAGAS NÃO OCUPADAS  
+1. Permitir que o usuário parceiro (estacionamento), crie e disponibilize as vagas não ocupadas para o usuário cliente(motorista).
+2. Permitir que o usuário cliente(motorista), tenha disponibilidade das vagas não ocupadas. 
 
 A aplicação irá utilizar da a API do iParking para pegar os dados dos estacionamentos cadastrados e números de vagas disponíveis, o usuário parceiro irá fazer o controle manualmente das vagas disponíveis para disponibiliza-las aos usuários clientes.
 
@@ -22,3 +22,4 @@ Duas issues específicas possuem relação com a feature:
 | [#31](https://github.com/ES2-UFPI/iparking/issues/31)  | Desenvolvimento principal do frontend | [quantEstacionamento-front](https://github.com/ES2-UFPI/iparking/tree/quantEstacionamento-front)
 
 2-----------
+Video de demosntração da aplicação (https://drive.google.com/drive/folders/1szTzc61PbW45GuEURpz03UfPd516-SND?usp=sharing)
