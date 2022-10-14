@@ -24,22 +24,22 @@ Foram utilizadas 2 issues para o desenvolvimento principal:
 
 ### Testes
 
-Foi utilizada a framework de testes disponibilizada pelo próprio Flutter na construção dos testes unitários. Assim como a framework demonstrada na disciplina, sua utilização é simples: cria-se uma pasta nomeada ```test``` na raiz do projeto, onde os arquivos de teste ficarão. Foram feitos seis testes no total, todos com o foco de validar as informações inseridas por um usuário durante o pagamento por cartão de crédito. Os testes estão linkados com a issue [#88](https://github.com/ES2-UFPI/iparking/issues/88).
+Nos testes foi utilizada a ferramenta do próprio GitHub, Actions. O teste é simples e testa apenas a build.
 
-![image](https://user-images.githubusercontent.com/96900706/194651986-bbf67d58-7daf-478b-a093-dbb91c2100f2.png)
+![image](https://imgur.com/1p9z6dB)
+![image](https://imgur.com/fcgGGyw)
 
 ## Resultados
 
-A implementação ocorreu com sucesso. Seu funcionamento se dá com o seguinte fluxo:
+A implementação aconteceu de forma satisfatória e seguiu o seguinte fluxo:
 
-1. Seleciona-se que o usuário deseja realizar o pagamento de sua vaga
-2. Escolhe-se o método de pagamento desejado, entre Cartão de Crédito, Pix e Dinheiro em Espécie.
-3. No caso do Cartão de Crédito, a aplicação pede os dados do cartão, que devem ser inseridos seguindo um padrão pré-definido.
-4. Depois da inserção dos dados do cartão, a aplicação mostra um resumo do pagamento, com o valor e o método selecionado.
-5. Caso seja escolhido Pix, uma tela com um código Pix para utilização em um aplicativo de pagamentos é mostrada.
-6. No caso do dinheiro em espécie, a aplicação instrui o usuário a procurar um terminal ou a recepção do local para pagamento.
+1. Seleciona o tipo de usuário: Pessoal ou Estacionamento.
+2. Ao selecionar o mesmo, vai aparecer o relatório financeiro.
+3. Ao clicar em "reservas" ele vai detalhar todos os tickets de determinado usuário.
+4. Indica se está aberto, ou seja, o usuário ainda está utilizando o estacionamento e não fechou seu ticket.
+5. Indica se está fechado, ou seja, o usuário já pagou por determinado ticket.
 
-Abaixo, prints da aplicação em funcionamento.
+Abaixo, vídeo demonstrando o funcionamento:
 
 
 | Tela  | Imagem |
