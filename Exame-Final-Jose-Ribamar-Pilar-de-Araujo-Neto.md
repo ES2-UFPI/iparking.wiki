@@ -14,9 +14,9 @@ Devido a problemas diversos no deploy da api tive que implementar em outro [repo
 
 1. Utilizado a arquitetura MVC contribuir na otimização da velocidade entre as requisições feitas pelo comando dos usuários.
 2. Principio SOLID para separar os componentes e funções.
-3. Single Instance para exconomizar memoria e processamento deixando apenas uma unica instacia da classe(factory-dart)
+3. Single Instance para economizar memória e processamento deixando apenas uma única instância da classe (factory-dart).
 
-### Issues
+### Issue
 
 
 | Issue  | Relevância | Branch |
@@ -25,7 +25,7 @@ Devido a problemas diversos no deploy da api tive que implementar em outro [repo
 
 ## Resultados
 
-A implementação ocorreu com sucesso.
+A implentação das funções e telas foi concluida com sucesso. Foi necessario fazer telas extras para o fluxo da estacionamento.
 
 ## Fluxo 
 
