@@ -19,3 +19,5 @@ Para visualizar todos os tutoriais, confira a [página de tutoriais](https://git
 * [Jaime Gabriel Alves Pereira](https://github.com/ES2-UFPI/iparking/wiki/PB19-Exame-Final-Jaime-Gabriel-Alves-Pereira)
 
 * [Claudio Matheus da Silva Sousa](https://github.com/ES2-UFPI/iparking/wiki/Desenvolvimento-de-Feature---PB-14---EXAME-FINAL---Claudio-Matheus-da-Silva-Sousa)
+
+* [José Ribamar Pilar de Araujo Neto](https://github.com/ES2-UFPI/iparking/wiki/Exame-Final-Jose-Ribamar-Pilar-de-Araujo-Neto)
