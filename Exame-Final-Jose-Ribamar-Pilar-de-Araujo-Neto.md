@@ -27,6 +27,15 @@ Devido a problemas diversos no deploy da api tive que implementar em outro [repo
 
 A implentação das funções e telas foi concluida com sucesso. Foi necessario fazer telas extras para o fluxo da estacionamento.
 
+# Testes
+Foram feitas testes de Rotas utilizadas.
+1. Rota de buscar solicitação.
+2. Rota de buscar usuario da solicitação.
+3. Rota de fechar solicitação.
+
+![Captura de tela](https://user-images.githubusercontent.com/45271784/195865199-de12360e-354d-46fa-939b-38054fa4d2b4.png)
+
+
 ## Fluxo 
 
 1. Usuário estacionamento aperta no icone na FAB e é direcionado para a tela de QRScan
